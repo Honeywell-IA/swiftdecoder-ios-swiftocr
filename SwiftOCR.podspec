@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name               = "SwiftOCR"
-  spec.version            = "6.5.0"
+  spec.version            = "6.9.2"
   spec.platform = :ios, '15.0'
   spec.ios.deployment_target = '15.0'
   spec.summary            = "SwiftOCR"
@@ -10,7 +10,7 @@ Pod::Spec.new do |spec|
   spec.author             = { "Honeywell" => "SwiftDecoder-Team" }
   spec.source            = { 
 	:git => "https://github.com/Honeywell-IA/swiftdecoder-ios-swiftocr.git",
-      	:tag => "6.5.0" 
+      	:tag => "6.9.2" 
 }
 spec.vendored_frameworks = 'SwiftOCR.xcframework'
 end

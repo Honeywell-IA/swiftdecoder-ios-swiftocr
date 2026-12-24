@@ -6,7 +6,7 @@
 	<dict>
 		<key>FBLPromises_Privacy.bundle/Info.plist</key>
 		<data>
-		0MDMHSR9geLmw4Hi69h1JeCrbpo=
+		jBvivN4sjFajRdk6DJdTyxG6r+A=
 		</data>
 		<key>FBLPromises_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>GTMSessionFetcher_Core_Privacy.bundle/Info.plist</key>
 		<data>
-		DCH1kUQhHf0u//v2AhpSSAYA3R0=
+		rGGEuFnd55yNPZ2qWqeGUTRNQ7o=
 		</data>
 		<key>GTMSessionFetcher_Core_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>GoogleDataTransport_Privacy.bundle/Info.plist</key>
 		<data>
-		HnXTaO8SuvCTxfNGGL5MTLurS/c=
+		iAjOgnuvqChMKnSG42Fsb/efN6k=
 		</data>
 		<key>GoogleDataTransport_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>GoogleToolboxForMac_Logger_Privacy.bundle/Info.plist</key>
 		<data>
-		MQ3sHsQDTmAltQOgsPq9XMdyklo=
+		q71HQxQmxkanA5rFT5XycE/30n4=
 		</data>
 		<key>GoogleToolboxForMac_Logger_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>GoogleToolboxForMac_Privacy.bundle/Info.plist</key>
 		<data>
-		D/qZYWja0g3GoUgFNrKoHkXP/PU=
+		bLig3Pri05LNxh8ufTOu+sjh120=
 		</data>
 		<key>GoogleToolboxForMac_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>GoogleUtilities_Privacy.bundle/Info.plist</key>
 		<data>
-		U5ocqveYSfHWLO4ngsQ/v414U3g=
+		5iY51O6c9rEouVKqAU9Ol38FUQ0=
 		</data>
 		<key>GoogleUtilities_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Headers/APIVersion.h</key>
 		<data>
-		UXZhQTF5A45hGN1CgA1mzshQORg=
+		EC8n6Af/3RZqS2SDgi5KVEmIfkQ=
 		</data>
 		<key>Headers/ARFrameForAdvPlugin.h</key>
 		<data>
@@ -90,7 +90,7 @@
 		</data>
 		<key>Headers/SwiftOCRDecoder.h</key>
 		<data>
-		ofUxceYwRQoNMbm+0y6Vrfioo8Q=
+		qRCKnbqPTjl6Ww3jFlTE0WDGraU=
 		</data>
 		<key>Headers/SwiftOCRLanguages.h</key>
 		<data>
@@ -98,7 +98,7 @@
 		</data>
 		<key>Headers/SwiftOCRResult.h</key>
 		<data>
-		47AIDBuyXJwqLeTc1QRBpgkxS9A=
+		vZc0pdWGnziHqzjS2uRGPBSXdt8=
 		</data>
 		<key>Headers/SwiftOCRResultListener.h</key>
 		<data>
@@ -110,11 +110,11 @@
 		</data>
 		<key>Headers/SwiftOCRTemplateARBasePlugin.h</key>
 		<data>
-		+aGMDvl7zZyfMA6gBoE9LmRNuxk=
+		YYVgcUKLal0EOLDZaE00+RlmnEE=
 		</data>
 		<key>Headers/SwiftOCRTemplateResult.h</key>
 		<data>
-		AZcYJ5mCmaSfMyK84mHrVwi365U=
+		l79uFnXnauKEtXimfZeE4ysMFDU=
 		</data>
 		<key>Headers/SwiftOCRTemplateTagListener.h</key>
 		<data>
@@ -134,11 +134,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		qq7ddU2kE4JPMqDr1u5IUIKpg4I=
+		y3re5iX3bYD2g5GfzMZtw0b0JKY=
 		</data>
 		<key>LatinOCRResources.bundle/Info.plist</key>
 		<data>
-		vToSo17ttGfjhHkjdfk2uurGj1M=
+		UcD7i/S7+lTcSagoTSz0YL1z9c8=
 		</data>
 		<key>LatinOCRResources.bundle/region_proposal_text_detector_tflite_gray_quantized.bincfg</key>
 		<data>
@@ -182,7 +182,7 @@
 		</data>
 		<key>nanopb_Privacy.bundle/Info.plist</key>
 		<data>
-		PTRKVBcp8ZU2jOQqA78VI5DETA0=
+		kb2ke7oloLuivfF8sm0J373xZY4=
 		</data>
 		<key>nanopb_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -199,7 +199,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q+BbI3lCJVaOxpExFPDayPFxV5Um9s8nX+HZQ0Zn1y8=
+			qW4nV1lLvM1faH8MKhi+Hw8gYimxXQDHAFMslVP4EeM=
 			</data>
 		</dict>
 		<key>FBLPromises_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -213,7 +213,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			933IkpC5Rn02cPH6u1pyCuVZV5QSYjSP3RwaxuRWuMw=
+			oWNXFPO2PWwqSeB4Wz+v/E0JXtz2adCsYSuaAvq24Hc=
 			</data>
 		</dict>
 		<key>GTMSessionFetcher_Core_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -227,7 +227,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tVmj8zXo7QhICLA6OZXfrELSPTFCCDO2leonXUxhfsU=
+			4BKNgiYdS2yl55EdacwWZhkHXJzCwNql+zfqfxecOk8=
 			</data>
 		</dict>
 		<key>GoogleDataTransport_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -241,7 +241,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dzO3Ikia8J+PIRMyPe7ruv/EKoR2ecE8ZUI4NgYWsD8=
+			PVMXwV8pKSK+uRnomFBRU6ph1evFDPG5xbC5ASxIl1Y=
 			</data>
 		</dict>
 		<key>GoogleToolboxForMac_Logger_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -255,7 +255,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wNQnEwBuPkNy8/Rw0wFNttqHm+cJG5YnJbtrLW9ZU7w=
+			Ub/GPy1AmGfljC5Nh25tfrnB+ij6r5IhRg9tkPYFx4w=
 			</data>
 		</dict>
 		<key>GoogleToolboxForMac_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -269,7 +269,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2qnIWLeXZajm4a3o5gliSTHJ/PxMN7zmfjlLpvQtv4s=
+			oeIdiC9v1GHcGLdzDV84GcqXsjgdYgM+jMQZmP3UwIs=
 			</data>
 		</dict>
 		<key>GoogleUtilities_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -283,7 +283,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z3V7RADoqSHj+QHnBBhi9jQTXETzf79kWhSypw1VrlI=
+			IY2MhZFQUanfZ83pQuBa+vQBcCnj02g6erlpatLpLs8=
 			</data>
 		</dict>
 		<key>Headers/ARFrameForAdvPlugin.h</key>
@@ -346,7 +346,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6mMkw1jNKFMplTzMjcAv/DlOcEhOQTBGvkucJHLP+bc=
+			Lajr4trMBr+NA0yEjgMD99JDFUWz5YmSBHCeVLKK+l8=
 			</data>
 		</dict>
 		<key>Headers/SwiftOCRLanguages.h</key>
@@ -360,7 +360,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6uwIteWaskeABjwz3efhtqwYPiDLF9Bz27jVBSMfZpw=
+			bdacUE90H2FNUh4fEefoM+0Rb9cTnCkLoK7505VrTUs=
 			</data>
 		</dict>
 		<key>Headers/SwiftOCRResultListener.h</key>
@@ -381,14 +381,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/zOXdBvTolsMmnmXb2Ho/NozA0kEmxLCwMyNrtTHgu0=
+			KsuTL6HJlwrC59nYdGVgz/Sl8gdikhhygEhWIGYhV9Q=
 			</data>
 		</dict>
 		<key>Headers/SwiftOCRTemplateResult.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tiM4fmOmwNwRGEgpGheSJOArYgA0Qe7KV2VlmnAHVoY=
+			JPOqDxrf7LndpzRP+rhdu8O3Y89AM2qC1TF4yBKgkto=
 			</data>
 		</dict>
 		<key>Headers/SwiftOCRTemplateTagListener.h</key>
@@ -423,7 +423,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RS+zD/ftmER8Oi7mLybuI4FKf7nHsyoGHxyRWxGX4Vg=
+			0RWm0oB1oOC188ITmuMjRJL3rfuXxTxe0MIlVYmZmLk=
 			</data>
 		</dict>
 		<key>LatinOCRResources.bundle/region_proposal_text_detector_tflite_gray_quantized.bincfg</key>
@@ -500,7 +500,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8bcc7tbMdC365oHZgLeUyAbQ5o+5NWk4ARVkxQQ8oLo=
+			1EAHjQfed8Q/raDvalkVlb5rCKdraptaYN6pXSI3S5M=
 			</data>
 		</dict>
 		<key>nanopb_Privacy.bundle/PrivacyInfo.xcprivacy</key>

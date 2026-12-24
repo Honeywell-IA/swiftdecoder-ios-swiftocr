@@ -14,6 +14,7 @@
 #import "TargetedSingleROIConfig.h"
 #import "MultipleROIOCRManager.h"
 #import "SwiftOCRLanguages.h"
+#import "SwiftOCRTemplateResult.h"
 
 /**
  *  @brief This enumeration represents type OCR detection.
@@ -119,7 +120,7 @@ typedef enum{
 - (void) removeOnResultListener:(id<SwiftOCRResultListener>)resultListener;
 
 /**
- * @brief Sets the respective symbol with openocr  to be used for OCR detection
+ * @brief Sets the respective symbol to be used for OCR detection
  *
  * @return
  *     true if set successfully else false
@@ -233,5 +234,27 @@ typedef enum{
  */
 
 -(NSArray*)getSupportedSwiftOCRLangauages;
+
+/**
+ * @brief Get OCR result for given uiimage
+ *
+ * @param uiimage to parse result
+ *
+ * @return returns result as a string for uiimage
+ *
+ */
+
+- (NSArray *)decodeImageOpenOCR:(UIImage *)image;
+
+/**
+ * @brief Get OCR result for given uiimage based on selected Template
+ *
+ * @param uiimage to parse result
+ *
+ * @return returns result as a string for uiimage
+ *
+ */
+
+- (NSArray *)decodeImageTemplateOCR:(UIImage *) image;
 
 @end

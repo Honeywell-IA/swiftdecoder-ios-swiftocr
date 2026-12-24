@@ -4,21 +4,9 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>.DS_Store</key>
-		<data>
-		sWFbLYndVf82caA7YzUwiYOFDQ8=
-		</data>
-		<key>ios-arm64/.DS_Store</key>
-		<data>
-		1ZfHDs6HQgAOY5xzZZrKZ3FJqnk=
-		</data>
-		<key>ios-arm64/SwiftOCR.framework/.DS_Store</key>
-		<data>
-		uVwp4TJS1PC9GwZJmmrvh3zWnWY=
-		</data>
 		<key>ios-arm64/SwiftOCR.framework/FBLPromises_Privacy.bundle/Info.plist</key>
 		<data>
-		0MDMHSR9geLmw4Hi69h1JeCrbpo=
+		DOY2uIExOK/Y1QpLVv03EmTu7jk=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/FBLPromises_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -26,7 +14,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GTMSessionFetcher_Core_Privacy.bundle/Info.plist</key>
 		<data>
-		DCH1kUQhHf0u//v2AhpSSAYA3R0=
+		XEbGD8zhMQ5nezQzc8pTVAbZRHA=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GTMSessionFetcher_Core_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -34,7 +22,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleDataTransport_Privacy.bundle/Info.plist</key>
 		<data>
-		HnXTaO8SuvCTxfNGGL5MTLurS/c=
+		Y5h4w3GuKP3+CKh+E73i27KU8+w=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleDataTransport_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -42,7 +30,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleToolboxForMac_Logger_Privacy.bundle/Info.plist</key>
 		<data>
-		MQ3sHsQDTmAltQOgsPq9XMdyklo=
+		HbHEt/D/Q+I6FX+HfuqSDTAOCR4=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleToolboxForMac_Logger_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -50,7 +38,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleToolboxForMac_Privacy.bundle/Info.plist</key>
 		<data>
-		D/qZYWja0g3GoUgFNrKoHkXP/PU=
+		swILMaDkxEBJ99z7Ap29szJoV/M=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleToolboxForMac_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -58,7 +46,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleUtilities_Privacy.bundle/Info.plist</key>
 		<data>
-		U5ocqveYSfHWLO4ngsQ/v414U3g=
+		snJ60qvaBVDPdzsB8zFrV5sgLow=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/GoogleUtilities_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -66,7 +54,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/APIVersion.h</key>
 		<data>
-		UXZhQTF5A45hGN1CgA1mzshQORg=
+		EC8n6Af/3RZqS2SDgi5KVEmIfkQ=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/ARFrameForAdvPlugin.h</key>
 		<data>
@@ -102,7 +90,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRDecoder.h</key>
 		<data>
-		ofUxceYwRQoNMbm+0y6Vrfioo8Q=
+		NzJ1oMaG6IUHu76HhmiSq2lPK5c=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRLanguages.h</key>
 		<data>
@@ -110,7 +98,7 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRResult.h</key>
 		<data>
-		47AIDBuyXJwqLeTc1QRBpgkxS9A=
+		vZc0pdWGnziHqzjS2uRGPBSXdt8=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRResultListener.h</key>
 		<data>
@@ -122,11 +110,11 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRTemplateARBasePlugin.h</key>
 		<data>
-		+aGMDvl7zZyfMA6gBoE9LmRNuxk=
+		YYVgcUKLal0EOLDZaE00+RlmnEE=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRTemplateResult.h</key>
 		<data>
-		AZcYJ5mCmaSfMyK84mHrVwi365U=
+		l79uFnXnauKEtXimfZeE4ysMFDU=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRTemplateTagListener.h</key>
 		<data>
@@ -146,11 +134,11 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/Info.plist</key>
 		<data>
-		qq7ddU2kE4JPMqDr1u5IUIKpg4I=
+		/sESA2ytNBnl3KUpEQy3Rmtp7wY=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/LatinOCRResources.bundle/Info.plist</key>
 		<data>
-		vToSo17ttGfjhHkjdfk2uurGj1M=
+		vx59UStCubtq+DToJU5RMB+EXM4=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/LatinOCRResources.bundle/region_proposal_text_detector_tflite_gray_quantized.bincfg</key>
 		<data>
@@ -194,15 +182,15 @@
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/SwiftOCR</key>
 		<data>
-		wuvdN/hJut/By2ASa9Jq6q3lYIQ=
+		XLuiAVurf3nO0ifdxJHw/i99ubs=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/_CodeSignature/CodeResources</key>
 		<data>
-		94F/FJKzs3/G89i3N2RDadcki9k=
+		4HZIqr1rvdGSTV/ToOouXhDExrk=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/nanopb_Privacy.bundle/Info.plist</key>
 		<data>
-		PTRKVBcp8ZU2jOQqA78VI5DETA0=
+		YNO88qPFsve6q3V7ilgYICG9ZTA=
 		</data>
 		<key>ios-arm64/SwiftOCR.framework/nanopb_Privacy.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -212,17 +200,9 @@
 		<data>
 		hStBNWE1YtFI54NmZACFRXLI8iM=
 		</data>
-		<key>ios-arm64_x86_64-simulator/.DS_Store</key>
-		<data>
-		FhFnLUWvOkff3+ps/zlKlhDqhck=
-		</data>
-		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/.DS_Store</key>
-		<data>
-		yH3pnMGrFEo/2ESyorhiXTmh01E=
-		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/APIVersion.h</key>
 		<data>
-		UXZhQTF5A45hGN1CgA1mzshQORg=
+		EC8n6Af/3RZqS2SDgi5KVEmIfkQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/ARFrameForAdvPlugin.h</key>
 		<data>
@@ -258,7 +238,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRDecoder.h</key>
 		<data>
-		ofUxceYwRQoNMbm+0y6Vrfioo8Q=
+		NzJ1oMaG6IUHu76HhmiSq2lPK5c=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRLanguages.h</key>
 		<data>
@@ -266,7 +246,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRResult.h</key>
 		<data>
-		47AIDBuyXJwqLeTc1QRBpgkxS9A=
+		vZc0pdWGnziHqzjS2uRGPBSXdt8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRResultListener.h</key>
 		<data>
@@ -278,11 +258,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRTemplateARBasePlugin.h</key>
 		<data>
-		+aGMDvl7zZyfMA6gBoE9LmRNuxk=
+		YYVgcUKLal0EOLDZaE00+RlmnEE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRTemplateResult.h</key>
 		<data>
-		AZcYJ5mCmaSfMyK84mHrVwi365U=
+		l79uFnXnauKEtXimfZeE4ysMFDU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRTemplateTagListener.h</key>
 		<data>
@@ -302,7 +282,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Info.plist</key>
 		<data>
-		mLV2kX7SQ+DWQcqCHHDJe9uC88g=
+		6rJ9+QZLXrGeCjmZc19WDHiaeyw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Modules/module.modulemap</key>
 		<data>
@@ -314,11 +294,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/SwiftOCR</key>
 		<data>
-		ep59XYxI8szwqk2mBtFnH0YzC4A=
-		</data>
-		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/_CodeSignature/CodeResources</key>
-		<data>
-		wD2PcvbYNx0Fb+Sso16KQdKeQIs=
+		9W1D5SWJeHub1BaYtTDx2jr4DAA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/right-arrow.png</key>
 		<data>
@@ -331,7 +307,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q+BbI3lCJVaOxpExFPDayPFxV5Um9s8nX+HZQ0Zn1y8=
+			ywgZe4UWSg3I0qbINboofrnJ1FqT1De296edn2+AV+Y=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/FBLPromises_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -345,7 +321,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			933IkpC5Rn02cPH6u1pyCuVZV5QSYjSP3RwaxuRWuMw=
+			C0eY9e+bOMWARcOr8TM+liK8PfZKeELG/eyqhhRSX2I=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/GTMSessionFetcher_Core_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -359,7 +335,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tVmj8zXo7QhICLA6OZXfrELSPTFCCDO2leonXUxhfsU=
+			DWNnnpkIM1+/lQl0FH5cg7Xo1D0K2767haKWyUtriKc=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/GoogleDataTransport_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -373,7 +349,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dzO3Ikia8J+PIRMyPe7ruv/EKoR2ecE8ZUI4NgYWsD8=
+			qiHB4wNgVWszko+GGfv6z30JswZxGkZ97RLzUDpcThE=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/GoogleToolboxForMac_Logger_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -387,7 +363,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wNQnEwBuPkNy8/Rw0wFNttqHm+cJG5YnJbtrLW9ZU7w=
+			S/ItcLtXIeNtln/alhOzz9CnCzEYTAOGXbqCSQpVc08=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/GoogleToolboxForMac_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -401,7 +377,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2qnIWLeXZajm4a3o5gliSTHJ/PxMN7zmfjlLpvQtv4s=
+			/1Gk7lclWmDtEkZcoCFgKqZwVNryBdh6q0QWYUxPK7M=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/GoogleUtilities_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -415,7 +391,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z3V7RADoqSHj+QHnBBhi9jQTXETzf79kWhSypw1VrlI=
+			IY2MhZFQUanfZ83pQuBa+vQBcCnj02g6erlpatLpLs8=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/Headers/ARFrameForAdvPlugin.h</key>
@@ -478,7 +454,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6mMkw1jNKFMplTzMjcAv/DlOcEhOQTBGvkucJHLP+bc=
+			k+1+ClzaCM1mF5wZ0NHUUHG0b/CRm7iddY0p7pdAdiE=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRLanguages.h</key>
@@ -492,7 +468,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6uwIteWaskeABjwz3efhtqwYPiDLF9Bz27jVBSMfZpw=
+			bdacUE90H2FNUh4fEefoM+0Rb9cTnCkLoK7505VrTUs=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRResultListener.h</key>
@@ -513,14 +489,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/zOXdBvTolsMmnmXb2Ho/NozA0kEmxLCwMyNrtTHgu0=
+			KsuTL6HJlwrC59nYdGVgz/Sl8gdikhhygEhWIGYhV9Q=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRTemplateResult.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tiM4fmOmwNwRGEgpGheSJOArYgA0Qe7KV2VlmnAHVoY=
+			JPOqDxrf7LndpzRP+rhdu8O3Y89AM2qC1TF4yBKgkto=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/Headers/SwiftOCRTemplateTagListener.h</key>
@@ -555,14 +531,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Na9CwzW5J3gna082io4MB2DH0QlE218HEFRC3s7F+3A=
+			jVfyenxop/5FX06b+S2UrfSOrtq+bMaTjtPK8LqyPP4=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/LatinOCRResources.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RS+zD/ftmER8Oi7mLybuI4FKf7nHsyoGHxyRWxGX4Vg=
+			jIEJslcq/buHaZjK5/WiwfmGEMcGmaiVJaC2cBEMpNs=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/LatinOCRResources.bundle/region_proposal_text_detector_tflite_gray_quantized.bincfg</key>
@@ -639,21 +615,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WNqrmFqPV/tentlLNVF/rzgYVYsfhURtgF1CwRkJk8M=
+			Q3UARngP+gHm6q5FI3xvOh5dyTDj3wMP+IMxMxPUUjY=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			L3L8VK9zG5mF5M4gYwUtKX9I1QDDzqXf0KoJOE5w05g=
+			8LQxoKmullS56jRiKWKz3eNARJFKKaG4mjbqtgYbHLM=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/nanopb_Privacy.bundle/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8bcc7tbMdC365oHZgLeUyAbQ5o+5NWk4ARVkxQQ8oLo=
+			d+5WznNGmRpSc/Y5w7dValrDtoTAycve6bfGUsbsprY=
 			</data>
 		</dict>
 		<key>ios-arm64/SwiftOCR.framework/nanopb_Privacy.bundle/PrivacyInfo.xcprivacy</key>
@@ -674,7 +650,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z3V7RADoqSHj+QHnBBhi9jQTXETzf79kWhSypw1VrlI=
+			IY2MhZFQUanfZ83pQuBa+vQBcCnj02g6erlpatLpLs8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/ARFrameForAdvPlugin.h</key>
@@ -737,7 +713,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6mMkw1jNKFMplTzMjcAv/DlOcEhOQTBGvkucJHLP+bc=
+			k+1+ClzaCM1mF5wZ0NHUUHG0b/CRm7iddY0p7pdAdiE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRLanguages.h</key>
@@ -751,7 +727,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6uwIteWaskeABjwz3efhtqwYPiDLF9Bz27jVBSMfZpw=
+			bdacUE90H2FNUh4fEefoM+0Rb9cTnCkLoK7505VrTUs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRResultListener.h</key>
@@ -772,14 +748,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/zOXdBvTolsMmnmXb2Ho/NozA0kEmxLCwMyNrtTHgu0=
+			KsuTL6HJlwrC59nYdGVgz/Sl8gdikhhygEhWIGYhV9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRTemplateResult.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tiM4fmOmwNwRGEgpGheSJOArYgA0Qe7KV2VlmnAHVoY=
+			JPOqDxrf7LndpzRP+rhdu8O3Y89AM2qC1TF4yBKgkto=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Headers/SwiftOCRTemplateTagListener.h</key>
@@ -814,7 +790,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TjF8H8EWmSYsjkqJoqg0RKhrpXKreZyu23jIfA1LmDk=
+			YO+/XIf/wq+8qK6JHxYKHcw72R++YTjISFt3ojbb4xo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/Modules/module.modulemap</key>
@@ -835,14 +811,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pGqiQyTQrwk5ZvK5Ra8moVN5lzIyqkMA6IboCyXsBdM=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/_CodeSignature/CodeResources</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			S7WAq9tNs6kqkTjTirI8FG8nrKl8HovDfX2gpjYrQf8=
+			hZqb69iNGPYzayiN3qb2ASQyO0srbwHkQnyFL6qklH0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SwiftOCR.framework/right-arrow.png</key>

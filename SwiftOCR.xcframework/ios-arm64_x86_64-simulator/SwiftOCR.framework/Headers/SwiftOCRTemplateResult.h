@@ -15,6 +15,8 @@
 #import <SwiftDecoder/DecodeResult.h>
 #import <SwiftDecoder/HSMDecodeResult.h>
 
+@class ARTrackingFrame;
+
 /**
  *  @brief This class holds the result for Template based OCR detection mode. It include both barcode and OCR details
  *  for the tags defined in the confgured templates.
@@ -31,5 +33,7 @@
  */
 @property (retain) HSMDecodeResult* barcodeDecodeResult;
 
-@end
+/** @brief Source camera frame used to associate these OCR measurements with the tracker. */
+@property (nonatomic, strong, nullable) ARTrackingFrame *trackingFrame;
 
+@end
